@@ -12,7 +12,7 @@
 
 ### Sobre mim
 
-Sou **João Ryan**, estudante do **8º período de Sistemas de Informação** na **UNIFACOL** e atuante no setor de **TI da Secretaria de Saúde de Moreno (PE)**.
+Sou **João Ryan**, concluí o curso de **Sistemas de Informação** na **UNIFACOL** e atuo no setor de **TI da Secretaria de Saúde de Moreno (PE)**.
 
 Fora do expediente, publico sites, ferramentas e jogos na [**Hydra Labs**](https://hydra-labs-studio.vercel.app) — meu estúdio pessoal de experimentos web. Gosto de interfaces rápidas, acessíveis, bem animadas e pensadas com segurança desde o início, além de explorar **cibersegurança** e **desenvolvimento de jogos**.
 
@@ -111,7 +111,7 @@ Fora do expediente, publico sites, ferramentas e jogos na [**Hydra Labs**](https
 ### Trajetória
 
 - **TI · Secretaria de Saúde de Moreno** *(2026 — atual)* — Suporte técnico e apoio aos sistemas utilizados no dia a dia da secretaria.
-- **Sistemas de Informação · UNIFACOL** *(8º período — em andamento)* — Desenvolvimento de software, bancos de dados, redes e engenharia de sistemas.
+- **Sistemas de Informação · UNIFACOL** *(concluído em 2026)* — Desenvolvimento de software, bancos de dados, redes e engenharia de sistemas.
 - **Formações complementares** — Trilhas de Python, Java, JavaScript, Front-end Frameworks e n8n (DIO & Impacta).
 
 ---
