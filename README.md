@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.webp" alt="João Ryan (@Ryannzadas) — Desenvolvedor Fullstack e criador da Hydra Labs" width="100%" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.webp" /><img src="assets/banner-claro.webp" alt="João Ryan (@Ryannzadas), desenvolvedor fullstack e criador da Hydra Labs, com o mascote roxo saindo de uma colina" width="100%" /></picture>
 
 <br />
 
@@ -72,7 +72,7 @@ Fora do expediente, publico sites, ferramentas e jogos na [**Hydra Labs**](https
       </a>
       <br />
       <strong>Hydra Labs</strong> — Vitrine oficial dos meus projetos<br />
-      <sub>Página de estúdio integrada à API do GitHub com atualização automática, esfera de partículas, HUD interativo e selo oficial.</sub>
+      <sub>Casa dos meus projetos, com vitrine que se atualiza pelo GitHub, um mascote em SVG que reage a quem visita, temas claro e escuro e selo oficial.</sub>
       <br /><br />
       <a href="https://hydra-labs-studio.vercel.app"><strong>Abrir site</strong></a> · <a href="https://github.com/Ryannzadas/hydra-labs-studio">Código</a>
     </td>
